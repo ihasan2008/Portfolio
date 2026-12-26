@@ -283,6 +283,54 @@ footer{padding:34px 0}
  .about-keywords{font-size:.7rem}
 }
 
+
+/* ABOUT — clean editorial layout */
+.about-section{position:relative;overflow:hidden}
+.about-intro-head{max-width:900px;margin:0 auto 54px}
+.about-label{display:flex;align-items:center;gap:12px;color:#cdb783;font:500 .7rem "DM Mono";letter-spacing:.18em}
+.about-label-line{width:34px;height:1px;background:#cdb783}
+.about-label-index{margin-left:auto;color:#77796f;font-size:.62rem;letter-spacing:.12em}
+.about-intro-head h2{margin-top:24px;font-size:clamp(2.7rem,6vw,5rem);line-height:1.04;letter-spacing:-.055em}
+.about-editorial{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(35px,7vw,100px);align-items:start;max-width:1040px;margin:0 auto}
+.about-main-copy{padding:5px 0 0}
+.about-main-copy p{max-width:650px;color:#aaa99f;font-size:1rem;line-height:2}
+.about-main-copy p+p{margin-top:18px}
+.about-main-copy .about-lead{color:#eee9dd;font:500 clamp(1.3rem,2.2vw,1.7rem)/1.55 "Space Grotesk";letter-spacing:-.02em;margin-bottom:25px}
+.about-lead strong{color:#d8bd86;font-weight:600}
+.about-text-link{display:inline-flex;align-items:center;gap:12px;margin-top:30px;padding-bottom:8px;border-bottom:1px solid rgba(216,189,134,.55);color:#e2d1ae;font-size:.88rem;font-weight:600;transition:gap .25s,color .25s}
+.about-text-link:hover{gap:18px;color:#fff}
+.about-text-link span{font-size:1.1rem}
+.about-side{position:relative;padding:28px 30px 22px;border:1px solid rgba(216,189,134,.17);border-radius:5px 22px 22px 22px;background:linear-gradient(145deg,rgba(30,30,26,.82),rgba(13,15,14,.75));box-shadow:0 25px 70px #0003}
+.about-side:before{content:"";position:absolute;top:-1px;left:28px;width:56px;height:2px;background:#d8bd86}
+.about-side-top{display:flex;justify-content:space-between;gap:12px;padding-bottom:22px;border-bottom:1px solid rgba(216,189,134,.16);color:#cdb783;font:500 .65rem "DM Mono";letter-spacing:.13em}
+.about-side-top span+span{color:#77796f}
+.about-direction{display:grid;grid-template-columns:34px 1fr;gap:12px;padding:19px 0;border-bottom:1px solid rgba(255,255,255,.065)}
+.direction-no{padding-top:2px;color:#cdb783;font:500 .68rem "DM Mono"}
+.about-direction b{display:block;color:#eae5d9;font:600 .96rem "Space Grotesk"}
+.about-direction small{display:block;margin-top:6px;color:#93948c;font-size:.8rem;line-height:1.6}
+.about-side-foot{display:flex;align-items:center;gap:10px;padding-top:21px;color:#a9ad9c;font:500 .59rem "DM Mono";letter-spacing:.1em}
+.about-live-dot{width:7px;height:7px;border-radius:50%;background:#b6c5a6;box-shadow:0 0 0 4px rgba(182,197,166,.12)}
+.about-values{max-width:1040px;margin:52px auto 0;padding:23px 0;border-top:1px solid rgba(216,189,134,.2);border-bottom:1px solid rgba(216,189,134,.2);display:flex;align-items:center;justify-content:space-between;gap:20px}
+.about-values-label{color:#9b988c;font:500 .65rem "DM Mono";letter-spacing:.14em}
+.about-values>div{display:flex;align-items:center;gap:clamp(10px,2vw,25px);color:#e8ddc5}
+.about-values b{font:500 .9rem "Space Grotesk"}
+.about-values i{color:#a6b49b;font-style:normal}
+@media(max-width:760px){
+ .about-intro-head{margin-bottom:35px}
+ .about-intro-head h2{font-size:clamp(2.45rem,9vw,3.8rem)}
+ .about-editorial{grid-template-columns:1fr;gap:38px}
+ .about-side{max-width:560px}
+ .about-values{margin-top:38px;align-items:flex-start;flex-direction:column}
+ .about-values>div{gap:clamp(9px,3vw,18px);flex-wrap:wrap}
+}
+@media(max-width:420px){
+ .about-label{font-size:.62rem}
+ .about-label-index{font-size:.55rem}
+ .about-main-copy p{font-size:.94rem;line-height:1.9}
+ .about-side{padding:24px 21px 20px}
+ .about-values b{font-size:.82rem}
+}
+
 </style>
 
 <style>
@@ -452,38 +500,38 @@ footer{border-color:#8ccca022;color:#91aa98}
 <div class="container"><div class="quick glass reveal"><article><i>⌘</i><b>Programming</b><small>Understand the fundamentals</small></article><article><i>◈</i><b>Problem Solving</b><small>Think, practice and improve</small></article><article><i>⌬</i><b>Web Development</b><small>Build useful experiences</small></article><article><i>✳</i><b>Continuous Learning</b><small>Grow through consistency</small></article></div></div>
 <section class="section about-section" id="about">
   <div class="container">
-    <div class="head reveal about-heading">
-      <span class="eyebrow">THE PERSON BEHIND THE PROJECTS</span>
-      <h2>Curious by nature.<br><span class="gradient">A learner by choice.</span></h2>
-      <p>A little more about who I am, what drives me, and the kind of work I want to create.</p>
+    <div class="about-intro-head reveal">
+      <div class="about-label"><span class="about-label-line"></span><span>ABOUT ME</span><span class="about-label-index">01 — WHO I AM</span></div>
+      <h2>Learning with purpose.<br><span class="gradient">Building through practice.</span></h2>
     </div>
-    <div class="about-layout">
-      <aside class="about-profile glass reveal">
-        <div class="profile-topline"><span>PERSONAL PROFILE</span><span class="profile-index">01 / 04</span></div>
-        <div class="profile-monogram">H<span>.</span></div>
-        <p class="profile-name">HaSaN</p>
-        <p class="profile-role">PROGRAMMING · PROBLEM SOLVING · TECHNOLOGY</p>
-        <div class="profile-divider"></div>
-        <p class="profile-note">I’m building my skills step by step — through questions, experiments, practice and real projects.</p>
-        <div class="profile-status"><span class="status-light"></span> OPEN TO LEARNING & COLLABORATION</div>
-      </aside>
-      <div class="about-story glass reveal">
-        <span class="story-kicker">MY STORY</span>
-        <h3>Turning curiosity<br>into <span class="gradient">practical skills.</span></h3>
-        <p>I’m HaSaN, an independent learner with a growing interest in programming, computer science, technology and problem solving. I like exploring how things work, understanding the ideas behind them, and turning what I learn into something practical.</p>
-        <p>This website is not a showcase of expertise or a list of finished achievements. It’s a living snapshot of my learning journey — the concepts I’m exploring, the projects I’m building, the mistakes I’m learning from and the progress I make along the way.</p>
-        <p>When I get stuck, I break the problem into smaller parts, read documentation, search for answers, experiment and try again. I believe consistent practice and clear thinking matter more than rushing through topics.</p>
-        <div class="about-principles">
-          <div class="principle"><span>01</span><div><b>Understand deeply</b><small>Focus on the why, not only the how.</small></div></div>
-          <div class="principle"><span>02</span><div><b>Learn by building</b><small>Turn ideas into small, practical experiments.</small></div></div>
-          <div class="principle"><span>03</span><div><b>Think through problems</b><small>Be patient, break things down and iterate.</small></div></div>
-          <div class="principle"><span>04</span><div><b>Keep improving</b><small>Reflect, document and make steady progress.</small></div></div>
-        </div>
+    <div class="about-editorial">
+      <div class="about-main-copy reveal">
+        <p class="about-lead">Hello, I’m <strong>HaSaN</strong> — an independent learner interested in programming, problem solving and technology.</p>
+        <p>I enjoy understanding how things work, exploring new ideas and turning what I learn into practical projects. For me, programming is more than writing code; it is a way to think clearly, solve problems and create useful things.</p>
+        <p>This portfolio reflects my ongoing journey. I share what I’m learning, the projects I’m building and the progress I make along the way. I’m not here to present myself as an expert — I’m here to keep learning, stay curious and improve through consistent effort.</p>
+        <p>My approach is simple: understand the fundamentals, practice regularly, learn from mistakes and keep moving forward one step at a time.</p>
+        <a class="about-text-link" href="#projects">Explore what I’m building <span aria-hidden="true">↗</span></a>
       </div>
+      <aside class="about-side reveal">
+        <div class="about-side-top"><span>MY LEARNING DIRECTION</span><span>02 / 04</span></div>
+        <div class="about-direction">
+          <span class="direction-no">01</span><div><b>Programming foundations</b><small>Build a strong understanding of core concepts.</small></div>
+        </div>
+        <div class="about-direction">
+          <span class="direction-no">02</span><div><b>Problem solving & DSA</b><small>Develop logical thinking through practice.</small></div>
+        </div>
+        <div class="about-direction">
+          <span class="direction-no">03</span><div><b>Web development</b><small>Create useful and interactive digital experiences.</small></div>
+        </div>
+        <div class="about-direction">
+          <span class="direction-no">04</span><div><b>Explore further</b><small>Keep growing toward cybersecurity and AI.</small></div>
+        </div>
+        <div class="about-side-foot"><span class="about-live-dot"></span> ALWAYS LEARNING · ALWAYS IMPROVING</div>
+      </aside>
     </div>
-    <div class="about-bottom reveal">
-      <div><span class="eyebrow">WHAT I'M WORKING TOWARD</span><p>Stronger programming foundations, sharper problem-solving skills and the ability to build useful, reliable software.</p></div>
-      <div class="about-keywords"><span>Learn</span><i>·</i><span>Practice</span><i>·</i><span>Solve</span><i>·</i><span>Improve</span></div>
+    <div class="about-values reveal">
+      <span class="about-values-label">THE WAY I LEARN</span>
+      <div><b>Understand</b><i>→</i><b>Practice</b><i>→</i><b>Solve</b><i>→</i><b>Improve</b></div>
     </div>
   </div>
 </section>
