@@ -350,6 +350,79 @@ footer{padding:34px 0}
 @media(max-width:700px){.hero-nameplate{margin-top:0;padding:17px 0 16px}.hero-nameplate h1{font-size:clamp(4.3rem,17vw,6.3rem)}.nameplate-top{font-size:.59rem;letter-spacing:.13em}.nameplate-index{font-size:.55rem}.nameplate-role{gap:9px;letter-spacing:.16em}.role-note{font-size:.55rem}}
 @media(max-width:380px){.nameplate-index{display:none}.hero-nameplate h1{font-size:4.2rem}.role-note{letter-spacing:.08em}}
 
+
+/* FINAL HERO + ABOUT POLISH */
+.nameplate-role{
+  gap:15px;margin-top:18px;
+  font-size:clamp(1.55rem,3.1vw,2.35rem);
+  font-weight:700;letter-spacing:.16em;
+  color:#e4d2aa;
+}
+.nameplate-role .role-rule{width:42px}
+.nameplate-role .role-divider{width:5px;height:5px}
+.nameplate-role .role-note{font-size:.62rem;letter-spacing:.13em;font-weight:400}
+@media(max-width:700px){
+ .nameplate-role{font-size:clamp(1.35rem,6vw,1.9rem);gap:10px;letter-spacing:.13em}
+ .nameplate-role .role-rule{width:25px}
+ .nameplate-role .role-note{font-size:.53rem;letter-spacing:.08em}
+}
+@media(max-width:380px){
+ .nameplate-role{font-size:1.28rem;gap:8px}
+ .nameplate-role .role-note{font-size:.49rem}
+}
+.about-section{isolation:isolate;padding-top:116px;padding-bottom:116px}
+.about-section:before{
+ content:"";position:absolute;z-index:-1;inset:0;
+ background:radial-gradient(ellipse at 8% 22%,rgba(201,170,112,.075),transparent 37%),
+ radial-gradient(ellipse at 92% 72%,rgba(170,188,157,.055),transparent 34%);
+ pointer-events:none
+}
+.about-intro-head{max-width:1040px;margin-bottom:58px}
+.about-label{font-size:.72rem;letter-spacing:.2em}
+.about-label-index{padding:7px 11px;border:1px solid rgba(216,189,134,.16);border-radius:3px;background:rgba(216,189,134,.035)}
+.about-intro-head h2{max-width:850px;margin-top:28px;font-size:clamp(3rem,6.4vw,5.4rem);line-height:1.02;letter-spacing:-.065em}
+.about-editorial{grid-template-columns:minmax(0,1.12fr) minmax(330px,.88fr);gap:clamp(42px,7vw,92px);max-width:1040px}
+.about-main-copy{position:relative;padding:8px 0 8px 25px;border-left:1px solid rgba(216,189,134,.28)}
+.about-main-copy:before{content:"";position:absolute;top:0;left:-2px;width:3px;height:58px;background:linear-gradient(#d8bd86,rgba(216,189,134,0))}
+.about-main-copy .about-lead{max-width:610px;margin-bottom:27px;font-size:clamp(1.55rem,2.5vw,1.95rem);line-height:1.48}
+.about-main-copy p:not(.about-lead){max-width:600px;font-size:1.02rem;line-height:2.05;color:#b3b0a6}
+.about-main-copy p+p{margin-top:19px}
+.about-text-link{margin-top:34px;font-size:.93rem}
+.about-side{padding:30px 31px 24px;border-radius:4px 22px 22px 22px;border-color:rgba(216,189,134,.23);background:linear-gradient(145deg,rgba(34,34,29,.92),rgba(16,17,15,.9));box-shadow:0 28px 80px rgba(0,0,0,.34),inset 0 1px rgba(255,255,255,.035)}
+.about-side-top{padding-bottom:20px;font-size:.67rem}
+.about-side-top span+span{font-size:.58rem;letter-spacing:.1em}
+.about-direction{grid-template-columns:42px 1fr;gap:13px;padding:21px 0}
+.direction-no{display:grid;place-items:center;width:31px;height:31px;padding:0;border:1px solid rgba(216,189,134,.22);border-radius:50%;background:rgba(216,189,134,.055);color:#d8bd86;font-size:.7rem}
+.about-direction b{font-size:1.02rem}
+.about-direction small{font-size:.84rem;line-height:1.7}
+.about-side-foot{padding-top:23px;font-size:.62rem;letter-spacing:.12em}
+.about-values{max-width:1040px;margin-top:58px;padding:25px 0;border-color:rgba(216,189,134,.24)}
+.about-values-label{font-size:.68rem;letter-spacing:.17em}
+.about-values b{font-size:1rem}
+.about-values i{font-size:1.05rem;color:#cdb783}
+@media(max-width:760px){
+ .about-section{padding-top:82px;padding-bottom:82px}
+ .about-intro-head{margin-bottom:39px}
+ .about-intro-head h2{font-size:clamp(2.65rem,10vw,4.1rem);line-height:1.06}
+ .about-editorial{grid-template-columns:1fr;gap:38px}
+ .about-main-copy{padding-left:19px}
+ .about-main-copy .about-lead{font-size:1.5rem}
+ .about-side{max-width:none}
+ .about-values{margin-top:42px}
+}
+@media(max-width:420px){
+ .about-label-index{font-size:.5rem;letter-spacing:.06em;padding:6px 7px}
+ .about-main-copy p:not(.about-lead){font-size:.95rem;line-height:1.9}
+ .about-side{padding:24px 20px 20px}
+ .about-side-top{font-size:.59rem}
+ .about-side-top span+span{font-size:.52rem}
+ .about-direction{grid-template-columns:35px 1fr;gap:10px}
+ .about-direction b{font-size:.94rem}
+ .about-direction small{font-size:.78rem}
+ .about-values>div{gap:10px}
+ .about-values b{font-size:.82rem}
+}
+
 </style>
 
 <style>
@@ -532,7 +605,7 @@ footer{border-color:#8ccca022;color:#91aa98}
         <a class="about-text-link" href="#projects">Explore what I’m building <span aria-hidden="true">↗</span></a>
       </div>
       <aside class="about-side reveal">
-        <div class="about-side-top"><span>MY LEARNING DIRECTION</span><span>02 / 04</span></div>
+        <div class="about-side-top"><span>MY LEARNING ROADMAP</span><span>THE NEXT STEPS</span></div>
         <div class="about-direction">
           <span class="direction-no">01</span><div><b>Programming foundations</b><small>Build a strong understanding of core concepts.</small></div>
         </div>
