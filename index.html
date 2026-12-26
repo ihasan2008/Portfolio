@@ -4,11 +4,11 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#080d18">
 <title>HaSaN | Programmer &amp; Problem Solver Portfolio</title>
-<meta name="description" content="Explore HaSaN’s portfolio: programming, problem solving, web development, JavaScript projects and a practical learning journey.">
+<meta name="description" content="Explore HaSaN’s personal portfolio, learning journey, programming projects, problem-solving practice and interests in web development and technology.">
 <meta name="author" content="HaSaN"><meta name="robots" content="index,follow,max-image-preview:large"><meta name="googlebot" content="index,follow">
 <link rel="canonical" href="https://ihasan2008.github.io/Portfolio/"><link rel="sitemap" type="application/xml" href="https://ihasan2008.github.io/Portfolio/sitemap.xml">
-<meta property="og:type" content="website"><meta property="og:site_name" content="HaSaN Portfolio"><meta property="og:title" content="HaSaN | Programmer &amp; Problem Solver Portfolio"><meta property="og:description" content="Explore programming, problem solving, web development and practical projects by HaSaN."><meta property="og:url" content="https://ihasan2008.github.io/Portfolio/"><meta property="og:image" content="https://ihasan2008.github.io/Portfolio/photo.jpg">
-<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="HaSaN | Programmer &amp; Problem Solver Portfolio"><meta name="twitter:description" content="Programming, problem solving, web development and practical projects by HaSaN."><meta name="twitter:image" content="https://ihasan2008.github.io/Portfolio/photo.jpg">
+<meta property="og:type" content="website"><meta property="og:site_name" content="HaSaN Portfolio"><meta property="og:title" content="HaSaN | Programmer &amp; Problem Solver Portfolio"><meta property="og:description" content="A personal portfolio documenting HaSaN’s learning journey, programming projects and exploration of problem solving and technology."><meta property="og:url" content="https://ihasan2008.github.io/Portfolio/"><meta property="og:image" content="https://ihasan2008.github.io/Portfolio/photo.jpg">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="HaSaN | Programmer &amp; Problem Solver Portfolio"><meta name="twitter:description" content="HaSaN’s learning journey, programming projects and exploration of problem solving and technology."><meta name="twitter:image" content="https://ihasan2008.github.io/Portfolio/photo.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfilePage","url":"https://ihasan2008.github.io/Portfolio/","mainEntity":{"@type":"Person","name":"HaSaN","alternateName":"ihasan2008","url":"https://ihasan2008.github.io/Portfolio/","image":"https://ihasan2008.github.io/Portfolio/photo.jpg","description":"A learner focused on programming, problem solving and building practical projects.","knowsAbout":["Programming","Problem Solving","JavaScript","HTML","CSS","Web Development"],"sameAs":["https://github.com/ihasan2008","https://facebook.com/ihasan2008","https://youtube.com/@ihasan2008"]}}
@@ -144,6 +144,143 @@ footer:before{
   .footer-inner{align-items:flex-start;flex-direction:column;gap:14px}
   .footer-links{width:100%}
   .footer-links a{flex:1}
+}
+
+
+/* ===== COMPLETE PORTFOLIO VISUAL REFINEMENT ===== */
+:root{--bg:#090a0b;--line:rgba(219,201,163,.15);--muted:#aaa79f;--white:#f4f0e7;--green:#b6c5a6;--gold:#d8bd86;--max:1200px;--radius:24px}
+html{scroll-padding-top:112px}
+body{letter-spacing:.005em}
+.container{width:min(var(--max),calc(100% - 56px))}
+.section{padding:112px 0}
+.head{max-width:760px;margin-bottom:48px}
+.head>p{max-width:660px;line-height:1.85}
+.eyebrow{font-size:.72rem;letter-spacing:.19em;color:#cdb783}
+h2{font-size:clamp(2.35rem,5.3vw,4rem);line-height:1.06}
+.glass{border-color:rgba(219,201,163,.15);background:linear-gradient(145deg,rgba(31,31,28,.94),rgba(14,15,14,.91));backdrop-filter:blur(22px)}
+.card{border-radius:22px}
+.nav-wrap{padding:18px 0}
+.nav{min-height:70px;border-radius:20px;padding:10px 18px 10px 24px}
+.links{gap:clamp(13px,2vw,25px)}
+.links a{font-size:.86rem;letter-spacing:.01em}
+.brand{font-size:1.65rem}
+.hero{min-height:810px;padding-top:150px;gap:76px}
+.hero .intro{max-width:590px;font-size:1.08rem;line-height:1.9}
+.hero .role{font-size:clamp(1.25rem,2.3vw,1.65rem);color:#d6c7a7}
+.portrait-wrap{max-width:440px}
+.portrait{width:min(100%,390px);box-shadow:0 35px 100px #000a}
+.quick{margin-top:10px;padding:26px 14px}
+.quick article{padding:10px 27px}
+.quick small{font-size:.83rem}
+.about-section{position:relative}
+.about-heading{margin-bottom:42px}
+.about-layout{display:grid;grid-template-columns:.72fr 1.28fr;gap:20px;align-items:stretch}
+.about-profile{padding:30px;min-height:100%;display:flex;flex-direction:column;position:relative;overflow:hidden}
+.about-profile:after{content:"H";position:absolute;right:-20px;bottom:-115px;font:700 22rem/.8 "Space Grotesk";color:rgba(218,190,137,.045);pointer-events:none}
+.profile-topline{display:flex;justify-content:space-between;gap:12px;color:#c7b58d;font:500 .66rem "DM Mono";letter-spacing:.15em}
+.profile-index{color:#817b6e}
+.profile-monogram{width:104px;height:104px;margin:55px 0 22px;display:grid;place-items:center;border:1px solid rgba(218,190,137,.35);border-radius:30px;background:linear-gradient(145deg,rgba(218,190,137,.16),rgba(164,184,148,.07));font:600 4.2rem/.9 "Space Grotesk";letter-spacing:-.1em;color:#f4ead4;box-shadow:inset 0 1px #fff2,0 20px 50px #0005}
+.profile-monogram span{color:#b7c5a7}
+.profile-name{font:600 2rem/1.1 "Space Grotesk";color:#f5f0e6}
+.profile-role{margin-top:11px;color:#b5aa91;font:500 .65rem/1.8 "DM Mono";letter-spacing:.12em}
+.profile-divider{height:1px;background:linear-gradient(90deg,rgba(218,190,137,.4),transparent);margin:28px 0 22px}
+.profile-note{max-width:330px;font-size:.94rem;line-height:1.9}
+.profile-status{display:flex;align-items:center;gap:9px;margin-top:auto;padding-top:35px;color:#c5c6ad;font:500 .62rem "DM Mono";letter-spacing:.08em}
+.status-light{width:7px;height:7px;flex:none;border-radius:50%;background:#b7c5a7;box-shadow:0 0 0 5px #b7c5a71b}
+.about-story{padding:clamp(26px,4vw,48px)}
+.story-kicker{color:#cdb783;font:500 .68rem "DM Mono";letter-spacing:.18em}
+.about-story h3{font-size:clamp(2rem,3.7vw,3.1rem);margin:17px 0 23px;line-height:1.1}
+.about-story>p{font-size:.96rem;line-height:1.95;color:#b7b3a9}
+.about-story>p+p{margin-top:14px}
+.about-principles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 22px;margin-top:30px;border-top:1px solid var(--line)}
+.principle{display:flex;align-items:flex-start;gap:13px;padding:17px 0;border-bottom:1px solid var(--line)}
+.principle>span{color:#cdb783;font:500 .68rem "DM Mono";padding-top:3px}
+.principle b{display:block;color:#eee8dc;font-size:.88rem;font-weight:700}
+.principle small{display:block;margin-top:4px;color:#96948c;font-size:.77rem;line-height:1.6}
+.about-bottom{margin-top:20px;padding:23px 28px;display:flex;align-items:center;justify-content:space-between;gap:24px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(100deg,rgba(218,190,137,.07),rgba(164,184,148,.035))}
+.about-bottom .eyebrow{font-size:.64rem}
+.about-bottom p{max-width:650px;margin-top:8px;color:#c0bbaf;font-size:.91rem;line-height:1.75}
+.about-keywords{display:flex;gap:9px;align-items:center;white-space:nowrap;color:#e4d5b4;font:500 .78rem "DM Mono"}
+.about-keywords i{color:#8f987f;font-style:normal}
+.focus-grid{gap:20px}
+.focus{padding:18px 18px 25px;overflow:hidden;border-radius:22px}
+.visual-banner{height:174px;margin:-18px -18px 23px;position:relative;overflow:hidden;background:#181916}
+.visual-banner:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(9,10,9,.78),transparent 72%)}
+.visual-banner img{width:100%;height:100%;object-fit:cover;opacity:.76;transition:transform .7s,opacity .7s}
+.card:hover .visual-banner img{transform:scale(1.055);opacity:.92}
+.visual-banner>span{position:absolute;z-index:1;left:18px;bottom:14px;color:#eee3ca;font:500 .65rem "DM Mono";letter-spacing:.13em;text-transform:uppercase}
+.focus .iconbox{margin-bottom:15px}
+.focus h3{font-size:1.3rem}
+.focus p{line-height:1.8}
+.project{padding:18px 18px 24px;overflow:hidden}
+.project .visual-banner{height:205px;margin-bottom:23px}
+.project h3{font-size:1.45rem}
+.project>p{line-height:1.85}
+.project-links{padding-top:24px}
+.project-links a{font-size:.82rem}
+.journey{gap:16px}
+.step{padding:25px;min-height:210px;border-radius:20px}
+.step-no{letter-spacing:.12em}
+.step h3{line-height:1.25}
+.step p{line-height:1.8}
+.process-grid{gap:18px}
+.process{padding:27px;border-radius:20px}
+.process strong{color:#e9dfca}
+.process p{line-height:1.85}
+.brand-panel{padding:clamp(28px,5vw,54px);border-radius:26px}
+.brand-panel h3{font-size:clamp(2rem,4vw,3rem);line-height:1.12}
+.brand-panel p{line-height:1.9}
+.social-group{padding:28px;border-radius:21px}
+.social-group h3{font-size:1.2rem}
+.social-link{padding:12px 15px;border-radius:12px}
+.contact{padding:clamp(28px,5vw,52px);border-radius:25px}
+.contact h3{font-size:clamp(1.8rem,3.4vw,2.6rem)}
+.contact p{line-height:1.9}
+footer{padding:34px 0}
+.back-top{border-color:rgba(218,190,137,.28)!important}
+@media(max-width:900px){
+ .container{width:min(var(--max),calc(100% - 42px))}
+ .hero{gap:35px;min-height:760px}
+ .about-layout{grid-template-columns:.8fr 1.2fr}
+ .profile-monogram{margin-top:38px}
+ .about-principles{gap:0 14px}
+}
+@media(max-width:700px){
+ .container{width:calc(100% - 34px)}
+ .section{padding:82px 0}
+ .nav-wrap{padding:9px 0}
+ .nav{min-height:60px}
+ .hero{padding-top:125px;padding-bottom:60px;gap:43px}
+ .hero .intro{font-size:1rem}
+ .quick{margin-top:0;padding:18px 7px}
+ .quick article{padding:8px 13px}
+ .about-layout{grid-template-columns:1fr;gap:15px}
+ .about-profile{min-height:390px;padding:25px}
+ .profile-monogram{margin:42px 0 18px}
+ .profile-status{padding-top:28px}
+ .about-story{padding:25px}
+ .about-story h3{font-size:2.2rem}
+ .about-principles{grid-template-columns:1fr}
+ .about-bottom{align-items:flex-start;flex-direction:column;padding:22px}
+ .about-keywords{white-space:normal;flex-wrap:wrap}
+ .visual-banner{height:190px}
+ .project .visual-banner{height:190px}
+ .journey{gap:12px}
+ .step{min-height:0}
+ .brand-panel{gap:22px}
+ .social-group{padding:23px}
+ .contact{gap:18px}
+}
+@media(max-width:420px){
+ .container{width:calc(100% - 28px)}
+ .section{padding:70px 0}
+ .about-story h3{font-size:1.95rem}
+ .about-profile{min-height:360px}
+ .profile-role{font-size:.58rem}
+ .quick article{padding:7px 9px}
+ .quick b{font-size:.9rem}
+ .project .visual-banner{height:165px}
+ .about-keywords{font-size:.7rem}
 }
 
 </style>
@@ -313,7 +450,43 @@ footer{border-color:#8ccca022;color:#91aa98}
 <div class="portrait-wrap reveal"><div class="halo"></div><div class="portrait"><img src="photo.jpg" alt="HaSaN profile portrait" fetchpriority="high"></div><div class="float glass f1"><i>✳</i> Keep learning</div><div class="float glass f2"><i>⌘</i> Build with purpose</div></div>
 </section>
 <div class="container"><div class="quick glass reveal"><article><i>⌘</i><b>Programming</b><small>Understand the fundamentals</small></article><article><i>◈</i><b>Problem Solving</b><small>Think, practice and improve</small></article><article><i>⌬</i><b>Web Development</b><small>Build useful experiences</small></article><article><i>✳</i><b>Continuous Learning</b><small>Grow through consistency</small></article></div></div>
-<section class="section" id="about"><div class="container"><div class="head reveal"><span class="eyebrow">A LITTLE ABOUT ME</span><h2>Learning in public.<br><span class="gradient">Growing through practice.</span></h2><p>This portfolio is a record of what I’m learning, exploring and creating — not a claim that I know everything.</p></div><div class="about-grid"><aside class="quote glass reveal"><div class="quote-mark">“</div><blockquote>Learn with curiosity. Practice with patience. Solve with clarity.</blockquote><small>MY LEARNING PHILOSOPHY</small></aside><div class="about-copy glass reveal"><p>I’m HaSaN, a learner interested in programming, technology and creative problem solving. I enjoy understanding how things work, experimenting with new ideas and building small projects that help me turn knowledge into real experience.</p><p>My approach is simple: learn a concept, try it myself, search when I get stuck, and improve through practice. I share parts of this journey so others can learn and grow alongside me.</p><div class="points"><div class="point"><b>Hands-on learning</b><p>Learning by making and testing.</p></div><div class="point"><b>Curiosity first</b><p>Asking questions and exploring.</p></div><div class="point"><b>Problem mindset</b><p>Breaking challenges into steps.</p></div><div class="point"><b>Steady progress</b><p>Improving one day at a time.</p></div></div></div></div></div></section>
+<section class="section about-section" id="about">
+  <div class="container">
+    <div class="head reveal about-heading">
+      <span class="eyebrow">THE PERSON BEHIND THE PROJECTS</span>
+      <h2>Curious by nature.<br><span class="gradient">A learner by choice.</span></h2>
+      <p>A little more about who I am, what drives me, and the kind of work I want to create.</p>
+    </div>
+    <div class="about-layout">
+      <aside class="about-profile glass reveal">
+        <div class="profile-topline"><span>PERSONAL PROFILE</span><span class="profile-index">01 / 04</span></div>
+        <div class="profile-monogram">H<span>.</span></div>
+        <p class="profile-name">HaSaN</p>
+        <p class="profile-role">PROGRAMMING · PROBLEM SOLVING · TECHNOLOGY</p>
+        <div class="profile-divider"></div>
+        <p class="profile-note">I’m building my skills step by step — through questions, experiments, practice and real projects.</p>
+        <div class="profile-status"><span class="status-light"></span> OPEN TO LEARNING & COLLABORATION</div>
+      </aside>
+      <div class="about-story glass reveal">
+        <span class="story-kicker">MY STORY</span>
+        <h3>Turning curiosity<br>into <span class="gradient">practical skills.</span></h3>
+        <p>I’m HaSaN, an independent learner with a growing interest in programming, computer science, technology and problem solving. I like exploring how things work, understanding the ideas behind them, and turning what I learn into something practical.</p>
+        <p>This website is not a showcase of expertise or a list of finished achievements. It’s a living snapshot of my learning journey — the concepts I’m exploring, the projects I’m building, the mistakes I’m learning from and the progress I make along the way.</p>
+        <p>When I get stuck, I break the problem into smaller parts, read documentation, search for answers, experiment and try again. I believe consistent practice and clear thinking matter more than rushing through topics.</p>
+        <div class="about-principles">
+          <div class="principle"><span>01</span><div><b>Understand deeply</b><small>Focus on the why, not only the how.</small></div></div>
+          <div class="principle"><span>02</span><div><b>Learn by building</b><small>Turn ideas into small, practical experiments.</small></div></div>
+          <div class="principle"><span>03</span><div><b>Think through problems</b><small>Be patient, break things down and iterate.</small></div></div>
+          <div class="principle"><span>04</span><div><b>Keep improving</b><small>Reflect, document and make steady progress.</small></div></div>
+        </div>
+      </div>
+    </div>
+    <div class="about-bottom reveal">
+      <div><span class="eyebrow">WHAT I'M WORKING TOWARD</span><p>Stronger programming foundations, sharper problem-solving skills and the ability to build useful, reliable software.</p></div>
+      <div class="about-keywords"><span>Learn</span><i>·</i><span>Practice</span><i>·</i><span>Solve</span><i>·</i><span>Improve</span></div>
+    </div>
+  </div>
+</section>
 <section class="section" id="focus"><div class="container"><div class="head reveal"><span class="eyebrow">WHAT I'M EXPLORING</span><h2>My current <span class="gradient">focus areas.</span></h2><p>Building a strong foundation first, then expanding into deeper areas of computer science and technology.</p></div><div class="focus-grid"><article class="focus glass card reveal"><div class="visual-banner"><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=85" alt="Close-up of a computer circuit board" loading="lazy"><span>Code & technology</span></div><div class="iconbox">⌘</div><h3>Programming</h3><p>Strengthening programming fundamentals, writing code, understanding logic and becoming more confident through practice.</p><div class="tags"><span class="tag">JavaScript</span><span class="tag">Fundamentals</span><span class="tag">Code Practice</span></div></article><article class="focus glass card reveal"><div class="visual-banner"><img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=85" alt="Person working through a problem on a laptop" loading="lazy"><span>Think & solve</span></div><div class="iconbox">◈</div><h3>Problem Solving</h3><p>Learning to analyze a problem, think step by step, explore possible solutions and improve the way I approach challenges.</p><div class="tags"><span class="tag">Logic</span><span class="tag">Algorithms</span><span class="tag">DSA</span></div></article><article class="focus glass card reveal"><div class="visual-banner"><img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=85" alt="Developer workspace with laptop" loading="lazy"><span>Digital craft</span></div><div class="iconbox">⌬</div><h3>Web Development</h3><p>Exploring how the web works and building responsive, accessible and useful websites and applications.</p><div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div></article></div></div></section>
 <section class="section" id="projects"><div class="container"><div class="head reveal"><span class="eyebrow">SELECTED WORK</span><h2>Projects & <span class="gradient">experiments.</span></h2><p>Small steps, practical experiments and learning projects. Explore the code and follow along as they evolve.</p></div><div class="project-grid">
 <article class="project glass card reveal"><div class="visual-banner"><img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1000&q=85" alt="JavaScript code on a computer screen" loading="lazy"><span>01 / Interactive learning</span></div><div class="project-top"><div class="project-symbol">JS</div><span class="project-state">Learning project</span></div><h3>JavaScript Quest</h3><p>An interactive learning project designed to support JavaScript practice through topics, challenges and problem-solving activities.</p><div class="tags"><span class="tag">JavaScript</span><span class="tag">Learning App</span></div><div class="project-links"><a href="https://ihasan2008.github.io/JS-Quest-Web/" target="_blank" rel="noopener">Live project ↗</a><a href="https://github.com/ihasan2008/JS-Quest-Web" target="_blank" rel="noopener">Source code ↗</a></div></article>
