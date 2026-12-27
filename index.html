@@ -776,6 +776,55 @@ img, svg, video { max-width: 100%; }
   .quick { grid-template-columns: 1fr 1fr; }
 }
 
+
+/* Prevent any page-level horizontal scrolling on phones */
+html {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip !important;
+}
+body {
+  width: 100%;
+  min-width: 0 !important;
+  max-width: 100%;
+  overflow-x: clip !important;
+}
+@supports not (overflow: clip) {
+  html, body { overflow-x: hidden !important; }
+}
+@media (max-width: 860px) {
+  .container, .nav-wrap, main, section, footer,
+  .hero, .hero-content, .hero-nameplate, .about-section {
+    box-sizing: border-box;
+    min-width: 0 !important;
+    max-width: 100% !important;
+  }
+  .hero { grid-template-columns: minmax(0, 1fr) !important; }
+  .hero-content, .portrait-wrap { min-width: 0 !important; }
+  .hero-nameplate h1, .nameplate-role { min-width: 0; max-width: 100%; }
+  .nameplate-role > span:first-child { max-width: 100%; }
+  .container * { min-width: 0; }
+  .container img, .container video, .container iframe {
+    max-width: 100%;
+  }
+}
+@media (max-width: 700px) {
+  .container { width: calc(100% - 28px) !important; }
+  .nav-wrap { width: 100%; }
+  .nav { width: 100%; min-width: 0; }
+  .links { max-width: calc(100vw - 34px); }
+  .hero { width: 100%; gap: 30px !important; }
+  .hero-nameplate { overflow-wrap: anywhere; }
+  .nameplate-role { flex-wrap: wrap; }
+  .quick, .focus-grid, .project-grid, .social-grid,
+  .process-grid, .journey, .points, .about-layout,
+  .about-editorial, .contact, .brand-panel {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+  .quick { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+  .actions { grid-template-columns: minmax(0, 1fr) !important; }
+}
+
 </style><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" referrerpolicy="no-referrer">
 </head>
 <body>
