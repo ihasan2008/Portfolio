@@ -720,6 +720,62 @@ footer{border-color:#8ccca022;color:#91aa98}
  .greeting-copy strong{font-size:1.65rem}
  .back-top{left:16px;bottom:18px;width:46px;height:46px;border-radius:14px}
 }
+
+/* Final mobile layout fixes */
+html, body { max-width: 100%; overflow-x: hidden; }
+img, svg, video { max-width: 100%; }
+.container, .hero-content, .hero-nameplate { min-width: 0; max-width: 100%; }
+.hero-nameplate h1 { max-width: 100%; }
+.nameplate-role {
+  display: flex;
+  align-items: baseline;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  width: 100%;
+  min-width: 0;
+  gap: 8px;
+}
+.nameplate-role > span:first-child {
+  font-size: clamp(5.4rem, 11.5vw, 9.7rem);
+  transform: none;
+  margin-right: 0;
+  letter-spacing: -.09em;
+  white-space: nowrap;
+}
+@media (max-width: 860px) {
+  .hero { min-width: 0; }
+  .hero-content { width: 100%; }
+}
+@media (max-width: 700px) {
+  .hero-nameplate { width: 100%; }
+  .hero-nameplate h1 { font-size: clamp(3.8rem, 16vw, 5.5rem); }
+  .nameplate-role { column-gap: 8px; row-gap: 5px; }
+  .nameplate-role > span:first-child {
+    font-size: clamp(2.45rem, 12.5vw, 5.2rem);
+    line-height: 1;
+    letter-spacing: -.085em;
+  }
+  .nameplate-role .role-divider { flex: 0 0 4px; }
+  .nameplate-role .role-note {
+    font-size: clamp(.48rem, 2.1vw, .62rem);
+    letter-spacing: .08em;
+  }
+  .intro, .role { overflow-wrap: anywhere; }
+  .actions { grid-template-columns: minmax(0, 1fr); }
+  .actions .btn { min-width: 0; }
+  .quick, .focus-grid, .project-grid, .social-grid, .process-grid,
+  .journey, .points { min-width: 0; }
+}
+@media (max-width: 380px) {
+  .container { width: calc(100% - 28px); }
+  .hero-nameplate h1 { font-size: clamp(3.3rem, 15.5vw, 4rem); }
+  .nameplate-role > span:first-child {
+    font-size: clamp(2.2rem, 11.8vw, 2.75rem);
+  }
+  .nameplate-role .role-note { letter-spacing: .04em; }
+  .quick { grid-template-columns: 1fr 1fr; }
+}
+
 </style><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" referrerpolicy="no-referrer">
 </head>
 <body>
