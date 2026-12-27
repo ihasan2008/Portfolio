@@ -423,6 +423,101 @@ footer{padding:34px 0}
  .about-values b{font-size:.82rem}
 }
 
+
+/* RESPONSIVE LAYOUT: tablet, mobile and compact screens */
+@media (max-width: 1024px) {
+  .container { width: min(var(--max), calc(100% - 40px)); }
+  .hero { gap: 34px; }
+  .nav { gap: 12px; }
+  .links { gap: 15px; }
+  .links a { font-size: .84rem; }
+  .portrait-wrap { max-width: 390px; }
+  .brand-panel, .contact { gap: 20px; }
+}
+@media (max-width: 860px) {
+  .nav { position: relative; }
+  .menu { display: grid; place-items: center; flex: 0 0 43px; }
+  .links {
+    display: none; position: absolute; top: calc(100% + 10px);
+    left: 0; right: 0; z-index: 25; padding: 12px;
+    flex-direction: column; gap: 2px; border: 1px solid var(--line);
+    border-radius: 15px; background: rgba(12, 14, 14, .98);
+    box-shadow: 0 20px 50px rgba(0,0,0,.4); backdrop-filter: blur(20px);
+  }
+  .links.open { display: flex; }
+  .links a { display: block; padding: 11px 12px; font-size: .95rem; }
+  .nav-right > a { display: none; }
+  .hero { min-height: 0; grid-template-columns: 1fr .78fr; gap: 26px; padding-top: 135px; }
+  .hero h1 { font-size: clamp(3.2rem, 7vw, 5.2rem); }
+  .portrait-wrap { max-width: 330px; }
+  .f1, .f2 { right: -8px; }
+  .quick { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .quick article:nth-child(2) { border-right: 0; }
+  .about-editorial { grid-template-columns: 1fr; }
+  .focus-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .journey { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .process-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 700px) {
+  .container { width: calc(100% - 34px); }
+  .section { padding: 72px 0; }
+  .hero { grid-template-columns: 1fr; padding-top: 122px; padding-bottom: 52px; gap: 42px; }
+  .hero-content { min-width: 0; }
+  .hero h1 { font-size: clamp(3.25rem, 15vw, 5rem); overflow-wrap: anywhere; }
+  .intro { max-width: 100%; font-size: 1rem; }
+  .portrait-wrap { width: min(100%, 330px); }
+  .quick { padding: 15px 5px; }
+  .quick article { padding: 10px 12px; min-width: 0; }
+  .about-grid, .about-editorial, .project-grid, .social-grid,
+  .focus-grid, .process-grid, .journey { grid-template-columns: minmax(0, 1fr); }
+  .about-copy, .quote, .focus, .project, .step, .process,
+  .social-group { min-width: 0; }
+  .brand-panel, .contact { grid-template-columns: minmax(0, 1fr); padding: 25px; }
+  .brand-actions, .contact-actions { flex-wrap: wrap; }
+  .footer-inner { flex-direction: column; text-align: center; }
+  .footer-links { justify-content: center; flex-wrap: wrap; }
+  .whatsapp { width: 52px; height: 52px; right: 16px; bottom: 16px; }
+}
+@media (max-width: 480px) {
+  .container { width: calc(100% - 28px); }
+  .section { padding: 62px 0; }
+  .nav { min-height: 56px; padding-inline: 12px; }
+  .brand { font-size: 1.35rem; }
+  .hero { padding-top: 112px; gap: 35px; }
+  .hero h1 { font-size: clamp(2.9rem, 14vw, 4.2rem); }
+  .hero-greeting { margin-bottom: 20px; }
+  .greeting-copy strong { font-size: clamp(1.9rem, 9vw, 2.6rem); }
+  .nameplate-top { flex-wrap: wrap; gap: 8px; }
+  .nameplate-index { margin-left: 0; }
+  .nameplate-role { flex-wrap: wrap; row-gap: 8px; }
+  .actions { display: grid; grid-template-columns: 1fr; }
+  .actions .btn { width: 100%; }
+  .meta { gap: 10px 14px; font-size: .72rem; }
+  .quick { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .quick article { border: 0; padding: 9px 8px; }
+  .quick b { font-size: .88rem; }
+  .quick small { font-size: .75rem; }
+  .about-main-copy, .about-side { padding: 22px; }
+  .about-values > div { flex-wrap: wrap; gap: 8px; }
+  .visual-banner { height: auto; min-height: 145px; }
+  .project { padding: 20px; }
+  .project-links { flex-wrap: wrap; gap: 12px; }
+  .brand-panel h3, .contact h3 { font-size: 1.55rem; }
+  .brand-actions .btn, .contact-actions .btn { flex: 1 1 135px; }
+  .footer-inner > span { line-height: 1.7; }
+  .back-top { right: 16px; bottom: 78px; }
+}
+@media (max-width: 360px) {
+  .container { width: calc(100% - 24px); }
+  .brand { font-size: 1.2rem; }
+  .menu { width: 39px; height: 39px; flex-basis: 39px; }
+  .hero h1 { font-size: 2.8rem; }
+  .quick { grid-template-columns: 1fr; }
+  .quick article { padding: 9px 12px; }
+  .nameplate-index { font-size: .62rem; }
+  .about-main-copy, .about-side { padding: 18px; }
+}
+
 </style>
 
 <style>
