@@ -518,6 +518,28 @@ footer{padding:34px 0}
   .about-main-copy, .about-side { padding: 18px; }
 }
 
+
+/* Make the PROGRAMMER title more prominent beneath HaSaN */
+.nameplate-role > span:not(.role-rule):not(.role-note) {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: clamp(2.45rem, 5.2vw, 4.35rem);
+  font-weight: 700;
+  line-height: .98;
+  letter-spacing: -.055em;
+  color: #f0e5cd;
+}
+.nameplate-role { gap: 14px; }
+@media (max-width: 700px) {
+  .nameplate-role > span:not(.role-rule):not(.role-note) {
+    font-size: clamp(2.15rem, 9vw, 3.35rem);
+  }
+}
+@media (max-width: 380px) {
+  .nameplate-role > span:not(.role-rule):not(.role-note) {
+    font-size: clamp(1.85rem, 8.5vw, 2.65rem);
+  }
+}
+
 </style>
 
 <style>
